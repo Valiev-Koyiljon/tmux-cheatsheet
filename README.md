@@ -6,13 +6,13 @@ Complete tmux configuration and tutorial for productivity on macOS.
 
 ## 📋 Table of Contents
 
-- [Installation](#installation)
-- [Configuration](#configuration)
-- [Quick Start](#quick-start)
-- [Commands Cheatsheet](#commands-cheatsheet)
-- [Keyboard Shortcuts](#keyboard-shortcuts)
-- [Productivity Workflows](#productivity-workflows)
-- [Troubleshooting](#troubleshooting)
+- [Installation](#-installation)
+- [Configuration](#-configuration)
+- [Quick Start](#-quick-start)
+- [Commands Cheatsheet](#-commands-cheatsheet)
+- [Keyboard Shortcuts](#-keyboard-shortcuts)
+- [Productivity Workflows](#-productivity-workflows)
+- [Troubleshooting](#-troubleshooting)
 
 ---
 
